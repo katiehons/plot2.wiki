@@ -1,7 +1,8 @@
 ## tutorials & reference
-[sequelize tutorial](https://sequelize.org/docs/v6/)
-[imports](https://sebhastian.com/sequelize-import-model/)
-[general db guide for electron](https://www.techiediaries.com/electron-data-persistence/)
+[sequelize tutorial](https://sequelize.org/docs/v6/)  
+[imports](https://sebhastian.com/sequelize-import-model/)  
+[general db guide for electron](https://www.techiediaries.com/electron-data-persistence/)  
+[queries helpfulness](https://dev.to/joannat/a-deeper-dive-into-sequelize-queries-dynamic-field-names-the-op-object-and-raw-sql-insertions-2pkb)
 
 ## Fix: ERROR: Please install sqlite3 package manually  
 
