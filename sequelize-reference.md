@@ -4,6 +4,9 @@
 [general db guide for electron](https://www.techiediaries.com/electron-data-persistence/)  
 [queries helpfulness](https://dev.to/joannat/a-deeper-dive-into-sequelize-queries-dynamic-field-names-the-op-object-and-raw-sql-insertions-2pkb)
 
+### joins/associations
+[association overview](https://javascript.plainenglish.io/four-sequelize-associations-you-should-know-415d8d413e1e)
+
 ## Fix: ERROR: Please install sqlite3 package manually  
 
 module.exports from [here](https://stackoverflow.com/questions/49582728/electronjs-please-install-sqlite3-package-manually)
